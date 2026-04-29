@@ -1,0 +1,5 @@
+Future tests:
+- overwrite key
+- delete missing key
+- get missing key
+- load stress
